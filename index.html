@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<title>محاضراتي</title>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<style>
+
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+h1{
+margin-bottom:30px;
+}
+
+.container{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+button{
+
+background:#2563eb;
+border:none;
+padding:15px;
+border-radius:12px;
+color:white;
+font-size:16px;
+cursor:pointer;
+
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+.lectures{
+display:none;
+margin-top:20px;
+}
+
+a{
+
+display:block;
+background:#1e293b;
+padding:12px;
+border-radius:10px;
+margin:8px;
+color:white;
+text-decoration:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>📚 Semester 6</h1>
+
+<div class="container">
+
+<button onclick="show('cms301')">CMS 301</button>
+<button onclick="show('cms372')">CMS 372</button>
+<button onclick="show('cms384')">CMS 384</button>
+<button onclick="show('cms317')">CMS 317</button>
+<button onclick="show('med311')">MED 311</button>
+
+</div>
+
+<div id="cms301" class="lectures">
+
+<h2>CMS 301</h2>
+
+<a href="#">Lecture 1</a>
+<a href="#">Lecture 2</a>
+<a href="#">Lecture 3</a>
+
+</div>
+
+<div id="cms372" class="lectures">
+
+<h2>CMS 372</h2>
+
+<a href="#">Lecture 1</a>
+<a href="#">Lecture 2</a>
+
+</div>
+
+<div id="cms384" class="lectures">
+
+<h2>CMS 384</h2>
+
+<a href="#">Lecture 1</a>
+<a href="#">Lecture 2</a>
+
+</div>
+
+<div id="cms317" class="lectures">
+
+<h2>CMS 317</h2>
+
+<a href="#">Lecture 1</a>
+
+</div>
+
+<div id="med311" class="lectures">
+
+<h2>MED 311</h2>
+
+<a href="#">Lecture 1</a>
+
+</div>
+
+<script>
+
+function show(id){
+
+document.querySelectorAll(".lectures").forEach(x=>x.style.display="none")
+
+document.getElementById(id).style.display="block"
+
+}
+
+</script>
+
+</body>
+</html>
